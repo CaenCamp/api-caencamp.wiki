@@ -6,4 +6,6 @@ Bienvenue sur le wiki du projet du backend des Caen.Camp.s !
 
 # Configuration de son IDE
 
+- [[Configuration de Vim pour faire du Php|configure-vim-php]]
+
 # Production / Hébergement du site
