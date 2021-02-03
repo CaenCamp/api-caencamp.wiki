@@ -33,6 +33,8 @@ En fait, j'ai installé Php sur mon laptop pour travailler sur un projet Symfony
 
 ```bash
 wget https://get.symfony.com/cli/installer -O - | bash
+
+symfony check:req
 ```
 
 ## Références
