@@ -11,7 +11,7 @@ sudo apt update
 Ensuite dans mon cas, j'ai un Nginx de présent sur mon laptop, et pas d'Apache. Il s'agit donc d'installer Php FPM: 
 
 ```bash
-sudo apt install php-fpm
+sudo apt install php-cli php-fpm php-mbstring php-xml php-intl php-pgsql
 ```
 
 Et là, en tout cas cela a fonctionné chez moi, la stack Php déjà présente en `7.2` est mise à jours en `7.4` !
@@ -21,7 +21,7 @@ Et là, en tout cas cela a fonctionné chez moi, la stack Php déjà présente e
 Ensuite, j'ai installé [Composer](https://getcomposer.org/) en global:
 
 ```bash
-sudo apt install curl php-cli php-mbstring git unzip
+sudo apt install curl git unzip
 cd ~
 curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
